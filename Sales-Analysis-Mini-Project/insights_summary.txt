@@ -1,0 +1,12 @@
+
+KEY INSIGHTS:
+1. 'Technology' generates the highest total sales among all categories.
+2. 'Furniture' has the lowest profit (check for high discounts or high return costs).
+3. 'East' region contributes the largest share of total sales.
+4. '2024-02' was the strongest sales month — worth investigating what drove it (season/promo).
+5. Top customer 'Customer_85' alone contributes a large share of revenue — a good candidate for loyalty offers.
+
+RECOMMENDATION:
+Focus marketing spend on East and Technology, review pricing/discount strategy for
+'Furniture' since sales are decent but profit is weak, and replicate whatever
+drove strong performance in 2024-02 in other months.
